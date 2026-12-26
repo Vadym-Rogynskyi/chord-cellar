@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chord Cellar</title>
+<meta name="description" content="Find any guitar chord, hear it on a plucked-string synth, build a progression and strum along.">
+<meta property="og:title" content="Chord Cellar">
+<meta property="og:description" content="Find any guitar chord, hear it on a plucked-string synth, build a progression and strum along.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/chord-cellar/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/chord-cellar/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5C1A1B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Chord Cellar</h1><label>Tuning<select id="tu"></select></label></header><div class="neck"><svg id="nk" viewBox="0 0 1160 190" role="application" aria-label="Guitar neck. Tap to place fingers."></svg><p id="nm" style="font-weight:600;margin-top:8px"></p></div>
+<main><section><h2>Chord</h2><div class="r" id="ro"></div><div class="r" id="qu"></div><h2 id="vt">Ways to play it</h2><div class="vs" id="vs"></div></section><section><h2>Progression</h2><div class="pg" id="pg"></div><p style="margin-bottom:14px">Tap a slot to drop the current chord in it.</p><div class="r" id="ps"></div><div class="r" id="st"></div><div style="display:flex;gap:24px;align-items:end;flex-wrap:wrap"><button class="go" id="go">Strum it</button><label><span id="bl">92 beats a minute</span><input type="range" id="bpm" min="50" max="170" value="92"></label></div></section></main>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
